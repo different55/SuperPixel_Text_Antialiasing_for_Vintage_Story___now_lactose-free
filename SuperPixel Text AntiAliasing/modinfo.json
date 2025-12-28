@@ -1,0 +1,10 @@
+{
+  "type": "code",
+  "modid": "textaa",
+  "name": "SuperPixel Text AntiAliasing",
+  "side": "client",
+  "authors": [ "different55" ],
+  "description": "Changes Cairo to use grayscale instead of subpixel antialiasing, or whatever you prefer.",
+  "version": "1.0.0",
+  "dependencies": { "game": "" }
+}
