@@ -1,10 +1,8 @@
 ﻿using System;
 using HarmonyLib;
-using JetBrains.Annotations;
 using Vintagestory.API.Common;
 
 namespace TextAA;
-[UsedImplicitly(ImplicitUseKindFlags.InstantiatedNoFixedConstructorSignature)]
 public class Core : ModSystem
 {
     public static ILogger Logger { get; private set; }
