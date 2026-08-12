@@ -5,6 +5,6 @@
   "side": "client",
   "authors": [ "different55" ],
   "description": "Changes Cairo to use grayscale instead of subpixel antialiasing, or whatever you prefer.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": { "game": "" }
 }
