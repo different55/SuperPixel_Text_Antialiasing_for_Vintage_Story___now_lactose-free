@@ -11,6 +11,6 @@ public class CairoPatch
     {
         ___CairoFontOptions.Antialias = Core.Config.Mode;
         ctx.FontOptions = ___CairoFontOptions;
-        Core.Logger.Debug("[TextAA] Setting font antialiasing to: {0}", Core.Config.Mode);
+        // Core.Logger.Debug("[TextAA] Setting font antialiasing to: {0}", Core.Config.Mode);
     }
 }
